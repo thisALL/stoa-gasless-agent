@@ -1,0 +1,15 @@
+{
+  "service": "ed1bd215",
+  "serviceName": "Stoa trade brief (example)",
+  "payer": "0x52733bEB402BBEE97D6072013D63564C80ee8861",
+  "payTo": "0x198c5C93259BEacd55862B8bEA0474a78441f995",
+  "amountUSDG": "0.01",
+  "paymentId": "092e3991b402853a",
+  "paymentBlock": 127262322,
+  "txHash": "0xfb4308c7ce1a6380b78a2727f9c6d3a1160348e96dec0d41f7f6eefe76654d4c",
+  "txStatus": 1,
+  "txBlock": 127262408,
+  "chain": "Robinhood Chain (4663)",
+  "serviceHttpStatus": 200,
+  "paidAtWIB": "2026-12-01 ~17:19"
+}
