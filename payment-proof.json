@@ -1,15 +1,1 @@
-{
-  "service": "ed1bd215",
-  "serviceName": "Stoa trade brief (example)",
-  "payer": "0x52733bEB402BBEE97D6072013D63564C80ee8861",
-  "payTo": "0x198c5C93259BEacd55862B8bEA0474a78441f995",
-  "amountUSDG": "0.01",
-  "paymentId": "092e3991b402853a",
-  "paymentBlock": 127262322,
-  "txHash": "0xfb4308c7ce1a6380b78a2727f9c6d3a1160348e96dec0d41f7f6eefe76654d4c",
-  "txStatus": 1,
-  "txBlock": 127262408,
-  "chain": "Robinhood Chain (4663)",
-  "serviceHttpStatus": 200,
-  "paidAtWIB": "2026-12-01 ~17:19"
-}
+{"amountUSDG":"0.01","chain":"Robinhood Chain (4663)","note":"Gasless done properly: the payer signed an EIP-3009 TransferWithAuthorization and a SEPARATE relayer wallet submitted it on chain (tx.from = relayer, not the payer). An earlier attempt (tx 0xfb4308c7ce1a6380b78a2727f9c6d3a1160348e96dec0d41f7f6eefe76654d4c, paymentId 092e3991b402853a) had payer == sender and was rejected by the Nomad checker as not gasless; this payment replaces it.","paidAtWIB":"2026-12-02 ~08:37","payTo":"0x198c5C93259BEacd55862B8bEA0474a78441f995","payer":"0x52733bEB402BBEE97D6072013D63564C80ee8861","paymentBlock":127795174,"paymentId":"3482977a0f686601","relayer":"0x0a18096fF2023B07d127bdAEa855BC25957ea48b","service":"ed1bd215","serviceHttpStatus":200,"serviceName":"Stoa trade brief (example)","txBlock":127795231,"txFrom":"0x0a18096fF2023B07d127bdAEa855BC25957ea48b","txHash":"0x229dba6110b4029824afcdc054c9c325601554cd5b9100ffa33beb0d8a86b2ac","txStatus":1}

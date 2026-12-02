@@ -37,7 +37,7 @@ legacy type-0 transaction with the chain's actual `eth_gasPrice` instead.
 ## Verified live payment
 
 - Service: `Stoa trade brief (example)` (`ed1bd215`), price 0.01 USDG
-- Tx: `0xfb4308c7ce1a6380b78a2727f9c6d3a1160348e96dec0d41f7f6eefe76654d4c`
+- Tx: `0x229dba6110b4029824afcdc054c9c325601554cd5b9100ffa33beb0d8a86b2ac` (submitted by a separate relayer wallet — true gasless)
   (Robinhood Chain, block 127262408, status 1)
 - Payer: `0x52733bEB402BBEE97D6072013D63564C80ee8861`
 - Result: service answered HTTP 200 with the paid trade brief.
